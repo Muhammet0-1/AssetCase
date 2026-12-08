@@ -1,3 +1,5 @@
+> **Moved:** this tool now lives in [lordms-devtools](https://github.com/Muhammet0-1/lordms-devtools/tree/main/tools/assetcase). This repository is archived and no longer updated.
+
 # AssetCase
 
 **A small offline Python CLI for supported local static asset path checks.**
